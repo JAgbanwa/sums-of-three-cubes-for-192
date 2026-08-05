@@ -1,4 +1,4 @@
-# SageMath code for computing rational points on elliptic curve
+ # SageMath code for computing rational points on elliptic curve
 # y^2 = x^3 - 384*n*x - (432*n^6 - 2304*n^3 - 1024)
 # For n = 3
 
